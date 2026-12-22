@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
-  "sha256": "ccf577cb9bfab3ae9749751710df733e85325ad7aa3dd48369989d41c0f46fd1",
-  "notes": "Visual novo, controle para todos com permissões, fila, busca, apelidos e atualização automática."
+  "version": "0.2.0",
+  "sha256": "57bbc8d66b0ee53fcb71fb4b05b31fa518b59ef5ccb950ec3438631cf7d17bcd",
+  "notes": "Amigos com convite em um clique, aviso quando o navegador segura o som, e correções: o play de quem entra na sala não volta mais atrás e os menus não aparecem cortados."
 }
