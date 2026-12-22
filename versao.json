@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "sha256": "07b41e3c6e74b53f4782d5dbe99b6cccd7ddd801522f25fb92e5816432e34c11",
-  "notes": "Reforço de segurança: a atualização agora é assinada, capas só dos servidores do YouTube e mais conferência do que chega dos outros. Remover um amigo troca o seu código de amigo.",
-  "sig": "fRBEB0h8ZkjzgXJltuuxfD0s0ji2ATL4fR0oX1SI0xDBYZRYvphJ3qlxqiJVBn4PZtzo9VMkZv8gAbVZiDqZxg=="
+  "version": "0.2.2",
+  "sha256": "c633a3aae1ec998e3e639723e1e5843ea8d7f465279779a0c56268d5e1a51082",
+  "notes": "A ligação que falha se refaz em segundos, também quando o dono sai e volta. Se o dono sai ou fecha o YouTube Music, cada um controla a própria música até a volta. Convite respondido não volta mais. E outras correções.",
+  "sig": "9Mj4bd26ACUP6tsYYXIWoFJCjugjYc3ejWASHaFpJF3JNGxmZJDm7r+f1RsBFI8de903Q2PNHYpmPqMQAU82XA=="
 }
