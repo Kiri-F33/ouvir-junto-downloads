@@ -1,6 +1,6 @@
 {
-  "version": "0.2.2",
-  "sha256": "c633a3aae1ec998e3e639723e1e5843ea8d7f465279779a0c56268d5e1a51082",
-  "notes": "A ligação que falha se refaz em segundos, também quando o dono sai e volta. Se o dono sai ou fecha o YouTube Music, cada um controla a própria música até a volta. Convite respondido não volta mais. E outras correções.",
-  "sig": "9Mj4bd26ACUP6tsYYXIWoFJCjugjYc3ejWASHaFpJF3JNGxmZJDm7r+f1RsBFI8de903Q2PNHYpmPqMQAU82XA=="
+  "version": "0.2.3",
+  "sha256": "77fa8dbbe9415fff368201d4a03b4c2799e814e55dce4a67252678399444ba27",
+  "notes": "Quem sai e volta logo para a sala vê os outros em segundos. Atualizar ficou mais claro: o botão abre a escolha da pasta e avisa se for a pasta errada. Convites respondidos ou cancelados somem de todos os lugares.",
+  "sig": "zGGeVYS6o1AVjFRfGM18EIDiW33kdrRfat6OBWU7R5GUSAOsnRSdSIsPOVUsPZ3Rc5cp/6YKRgclTp9+OKlfvg=="
 }
