@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
-  "sha256": "77fa8dbbe9415fff368201d4a03b4c2799e814e55dce4a67252678399444ba27",
-  "notes": "Quem sai e volta logo para a sala vê os outros em segundos. Atualizar ficou mais claro: o botão abre a escolha da pasta e avisa se for a pasta errada. Convites respondidos ou cancelados somem de todos os lugares.",
-  "sig": "zGGeVYS6o1AVjFRfGM18EIDiW33kdrRfat6OBWU7R5GUSAOsnRSdSIsPOVUsPZ3Rc5cp/6YKRgclTp9+OKlfvg=="
+  "version": "0.2.4",
+  "sha256": "3e448cc01d52ebf2b8d9c0d4f9a399cc81e0cc4067a44217d4cd67e59c18854c",
+  "notes": "A mesma música posta na fila para tocar de novo não é mais pulada quando o dono da sala está em anúncio. O aviso de ligação que não fechou não volta à tela depois que ela fecha.",
+  "sig": "hcFd1afAGhCJ4ZEqtCjV03BIaopW0Era861AfoK17pOcydYCj5T7gVL3UvTKKJHdY2B4VTS5XYd0zINz+MKWEw=="
 }
