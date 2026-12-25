@@ -1,6 +1,6 @@
 {
-  "version": "0.2.5",
-  "sha256": "ae355a5a366c9b50f3634187b9941b0d2b6b7e195b66360044e5279741891950",
-  "notes": "A janelinha não fica mais presa em \"Conferindo…\" depois de hibernar o PC ou deixar a aba parada. Se o navegador puser a aba do YouTube Music para dormir, aparece o botão \"Acordar a aba\". Se a extensão parar de responder, aparece o botão \"Reiniciar a extensão\".",
-  "sig": "LoPPTLO1AWphtTCeq5XldCunDbDkrL99bc4qK7pnDA3+Gk32HLxIcYZKZN/eqQ1BqKjoh9Ey9FZMGJgO57nZoA=="
+  "version": "0.3.0",
+  "sha256": "923c447ff05f20288168bdb5a97e082f6a52af263437d55387f3c20e0bfe4f7e",
+  "notes": "Novidade em Amigos: \"Proteger meus amigos\" guarda uma cópia cifrada da lista na internet e dá um código de recuperação, para ter tudo de volta em outro PC. Só funciona se você ligar. Ajustes agora mostra o que mudou em cada versão. Com 20 pedidos de amizade esperando, o aviso agora fala dos pedidos.",
+  "sig": "AqH8ft94msnOOLH1UWsPEqkcdW8aR3qyWI0gknpCWsBI4Pj1D+1ptziO098Dk4/NNKlqaAp33tfjZQI1puTNSg=="
 }
