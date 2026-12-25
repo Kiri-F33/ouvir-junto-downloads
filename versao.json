@@ -1,6 +1,6 @@
 {
-  "version": "0.2.4",
-  "sha256": "3e448cc01d52ebf2b8d9c0d4f9a399cc81e0cc4067a44217d4cd67e59c18854c",
-  "notes": "A mesma música posta na fila para tocar de novo não é mais pulada quando o dono da sala está em anúncio. O aviso de ligação que não fechou não volta à tela depois que ela fecha.",
-  "sig": "hcFd1afAGhCJ4ZEqtCjV03BIaopW0Era861AfoK17pOcydYCj5T7gVL3UvTKKJHdY2B4VTS5XYd0zINz+MKWEw=="
+  "version": "0.2.5",
+  "sha256": "ae355a5a366c9b50f3634187b9941b0d2b6b7e195b66360044e5279741891950",
+  "notes": "A janelinha não fica mais presa em \"Conferindo…\" depois de hibernar o PC ou deixar a aba parada. Se o navegador puser a aba do YouTube Music para dormir, aparece o botão \"Acordar a aba\". Se a extensão parar de responder, aparece o botão \"Reiniciar a extensão\".",
+  "sig": "LoPPTLO1AWphtTCeq5XldCunDbDkrL99bc4qK7pnDA3+Gk32HLxIcYZKZN/eqQ1BqKjoh9Ey9FZMGJgO57nZoA=="
 }
